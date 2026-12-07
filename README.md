@@ -1,0 +1,1 @@
+# analisis_rango_salarial-4totrimestre_mexico2025
